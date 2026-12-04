@@ -988,63 +988,29 @@ nav {
   align-items: start;
 }
 
-.move-notice {
-  position: relative;
-  z-index: 4;
-  margin-top: 0;
-  padding-top: 0;
-  padding-bottom: 0;
-  margin-bottom: 0;
+.holiday-greeting {
+  margin-top: var(--homepage-block-gap);
+  scroll-margin-top: 110px;
 }
 
-.move-notice__layout {
-  position: relative;
-  align-items: stretch;
-}
-
-.move-notice__image {
+.holiday-greeting__image {
   margin: 0;
-  height: 100%;
-  min-height: 100%;
   width: calc(100% - 28px);
   justify-self: end;
-  aspect-ratio: auto;
-  overflow: hidden;
-  background: rgba(255, 255, 255, 0.32);
 }
 
-.move-notice__image img {
+.holiday-greeting__image img {
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
+  height: auto;
 }
 
-.move-notice__panel {
-  position: relative;
-  display: flex;
-  flex-direction: column;
+.holiday-greeting__panel {
+  display: grid;
   gap: var(--space-24);
-  align-self: stretch;
-  width: 100%;
-  min-height: 100%;
-  justify-self: start;
-  padding: var(--space-32);
-  padding-bottom: 0;
-  padding-left: 0;
-  padding-right: 0;
-  border: 0;
-  background: transparent;
-  box-shadow: none;
-  backdrop-filter: none;
 }
 
-.move-notice__header {
-  position: relative;
-  top: -32px;
-}
-
-.move-notice__header h2 {
+.holiday-greeting__panel h2 {
   margin: 0;
   font-size: var(--homepage-heading-size);
   letter-spacing: var(--homepage-heading-tracking);
@@ -1052,43 +1018,23 @@ nav {
   color: var(--color-ink);
 }
 
-.move-notice__date {
-  width: fit-content;
-  margin: auto 0 0;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.move-notice__date {
-  padding: 0;
-  background: transparent;
-  color: var(--brand-orange);
-}
-
-.move-notice__copy {
+.holiday-greeting__copy {
   display: grid;
   gap: var(--space-16);
 }
 
-.move-notice__copy p {
+.holiday-greeting__copy p {
   margin: 0;
   color: #16120f;
-}
-
-.move-notice__copy p {
-  max-width: none;
   font-size: 0.95rem;
   line-height: 1.52;
-  text-align: left;
 }
 
 .brand-pillars__grid {
   align-items: stretch;
 }
 
-.move-notice + .whats-new,
+.holiday-greeting + .whats-new,
 .whats-new + .brand-pillars,
 .brand-pillars + .story-section,
 .story-section + .people-section,
@@ -1097,9 +1043,6 @@ nav {
   margin-top: var(--homepage-block-gap);
 }
 
-.move-notice {
-  margin-top: var(--homepage-block-gap);
-}
 
 .brand-pillars,
 .whats-new,
@@ -2149,7 +2092,7 @@ body.project-modal-open {
     gap: var(--space-32);
   }
 
-  .move-notice {
+  .holiday-greeting {
     margin-top: 0;
     padding-top: var(--space-32);
   }
@@ -2163,7 +2106,7 @@ body.project-modal-open {
   .story-section__media,
   .people-section__media,
   .leadership-section__media,
-  .move-notice__image {
+  .holiday-greeting__image {
     width: 100%;
     justify-self: start;
   }
@@ -2413,30 +2356,9 @@ body.project-modal-open {
     padding-left: 0.34em;
   }
 
-  .move-notice {
+  .holiday-greeting {
     margin-top: var(--homepage-block-gap);
     padding-bottom: var(--space-24);
-  }
-
-  .move-notice__image {
-    aspect-ratio: 4 / 3.2;
-    width: 100%;
-    justify-self: start;
-  }
-
-  .move-notice__panel {
-    min-height: auto;
-    padding: 32px 0 var(--space-24);
-    gap: 14px;
-  }
-
-  .move-notice__header h2 {
-    text-align: left;
-    margin-bottom: 0;
-  }
-
-  .move-notice__header {
-    top: 0;
   }
 
   .brand-pillars {
@@ -2452,7 +2374,7 @@ body.project-modal-open {
     order: 1;
   }
 
-  .move-notice + .whats-new,
+  .holiday-greeting + .whats-new,
   .whats-new + .brand-pillars,
   .brand-pillars + .story-section,
   .story-section + .people-section,

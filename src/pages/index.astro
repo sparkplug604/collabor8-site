@@ -13,9 +13,9 @@ const heroImage = {
   alt: 'Evening view of a mixed-use retail village with illuminated architecture',
 };
 
-const gastownImage = {
-  src: withBase('/client-home/coldwell-building.jpeg'),
-  alt: 'Coldwell Building streetscape in Gastown, Vancouver',
+const holidayImage = {
+  src: withBase('/client-home/snowy-cordova.jpg'),
+  alt: 'Snow falling on the Coldwell Building and Cordova Street in Gastown',
 };
 
 const leadershipImage = {
@@ -24,13 +24,6 @@ const leadershipImage = {
 };
 
 const heroWords = ['Imagine', 'Create', 'Deliver'];
-
-const moveNotice = {
-  title: 'We Have Moved!',
-  detail:
-    "We're excited to begin this next chapter while continuing to support our clients through our regular phone, email, and Zoom coordinates.",
-  location: 'Coldwell Building - Historic Gastown, Vancouver',
-};
 
 const pillars = [
   {
@@ -114,28 +107,23 @@ const leadership = [
       </div>
     </section>
 
-    <section class="move-notice" aria-label="Studio move update">
+    <section class="holiday-greeting" id="happy-holidays" aria-labelledby="holiday-title">
       <div class="container">
-        <article class="homepage-split move-notice__layout">
-          <div class="move-notice__panel">
-            <div class="move-notice__header">
-              <h2>{moveNotice.title}</h2>
+        <article class="homepage-split">
+          <div class="holiday-greeting__panel">
+            <h2 id="holiday-title">Happy Holidays!</h2>
+            <div class="holiday-greeting__copy">
+              <p>Now settled into our new office space in the heart of Gastown, we wish you the very best during this festive season. Wishing you a season filled with laughter, good company, and memorable moments.</p>
+              <p>We thank you for being part of our journey this year. We look forward to all that we'll accomplish together in the year ahead.</p>
             </div>
-
-            <div class="move-notice__copy">
-              <p>As of June 15th, 2026, <span class="brand-inline-full"><span class="wordmark-inline">collabor8</span> Architecture + Design (BC)</span> has officially moved into our new space at the Coldwell Building in the heart of historic Gastown.</p>
-              <p>{moveNotice.detail}</p>
-            </div>
-
-            <p class="move-notice__date">{moveNotice.location}</p>
           </div>
 
-          <figure class="move-notice__image">
+          <figure class="holiday-greeting__image">
             <img
-              src={gastownImage.src}
-              alt={gastownImage.alt}
-              width="1400"
-              height="875"
+              src={holidayImage.src}
+              alt={holidayImage.alt}
+              width="1536"
+              height="1024"
               loading="lazy"
               decoding="async"
               referrerpolicy="no-referrer"
@@ -244,10 +232,10 @@ const leadership = [
         <div class="homepage-split people-section__grid">
           <figure class="people-section__media">
             <img
-              src={withBase('/client-home/our-people-r1.jpeg')}
-              alt="collabor8 team members outdoors together"
-              width="2048"
-              height="1536"
+              src={withBase('/client-home/open-house-team.jpg')}
+              alt="collabor8 team members gathered at the office open house"
+              width="1745"
+              height="1309"
               loading="lazy"
               decoding="async"
             />
